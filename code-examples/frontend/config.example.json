@@ -1,0 +1,19 @@
+// Configuration File Example
+// File: config.json
+// IMPORTANT: Add this file to .gitignore - contains sensitive data!
+
+{
+  "credentials": {
+    "username": "your-username",
+    "password": "your-password"
+  },
+  "amplify": {
+    "userPoolId": "ap-south-1_xxxxxxxxx",
+    "userPoolClientId": "xxxxxxxxxxxxxxxxxx",
+    "identityPoolId": "ap-south-1:xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+  },
+  "aws": {
+    "region": "ap-south-1"
+  }
+}
+

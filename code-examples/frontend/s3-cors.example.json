@@ -1,0 +1,21 @@
+// S3 CORS Configuration Example
+// Apply this to your S3 bucket: Permissions → Cross-origin resource sharing (CORS)
+
+[
+  {
+    "AllowedHeaders": ["*"],
+    "AllowedMethods": [
+      "HEAD",
+      "GET",
+      "PUT"
+    ],
+    "AllowedOrigins": ["*"],
+    "ExposeHeaders": [],
+    "MaxAgeSeconds": 0
+  }
+]
+
+// Production Recommendation:
+// Replace "AllowedOrigins": ["*"] with specific domains:
+// "AllowedOrigins": ["https://yourdomain.com", "https://www.yourdomain.com"]
+
